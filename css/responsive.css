@@ -1,0 +1,180 @@
+@media screen and (max-width: 1100px) {
+    html {
+        font-size: 13px;
+    }
+    .title h1 {
+        font-size: 7rem;
+    }
+    .pr .prvideo {
+        width: 85%;
+    }
+    .abme h2 {
+        font-size: 4.5rem;
+    }
+    .abme .left {
+        padding-top: 50px;
+        justify-content: flex-start;
+        align-content: flex-start;
+        gap: 10px;
+    }
+    .abme .left .le {
+        width: 100%;
+        height: 40%;
+        padding-top: 0px;
+    }
+    .abme .left .ri {
+        width: 100%;
+        height: 40%;
+        padding-top: 0px;
+    }
+    .short-form h2 {
+        padding: 4rem;
+    }
+    .short-form-c .inner {
+        padding-top: 5rem;
+    }
+    .short-form-c .inner .sh {
+        flex-basis: 30%;
+        gap: 20px;
+        height: 500px;
+    }
+    footer h1 {
+        font-size: 6rem;
+    }
+    .long-form-inside {
+        
+        width: 1100px;
+    }
+    .long-form-inside .top2{
+        display: block;
+        margin: 0 auto;
+    }
+    .long-form-inside iframe{
+        width: 640px;
+        height: 360px;
+    }
+    .long-form-inside .gray {
+        width: 60%;
+
+    }
+    .long-form-inside .gray p{
+        text-align: left;
+    
+    }
+    .long-form-inside .bottom0 {
+        width: 100%;    
+        background-color: #FAF0CA;
+    }
+    .long-form-inside .bottom {
+        width: 80%;
+
+    }
+    .long-form-inside .bottom img{
+        width: 150px;
+        height: 84px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+    html{
+        font-size: 10px;
+    }
+    .title h1{
+        font-size: 6rem;
+    }
+    .pr{
+        padding: 7rem 0;
+    }
+    .pr .prvideo {
+        margin-top: 100px;
+        height: 394px;
+    }
+    .abme .right{
+        background: url(../images/profile_1.png) no-repeat center/contain;
+
+    }
+    .long-form .sh {
+        width: 100%;
+        height: 300px;
+    }
+    .long-form .inner {
+        width: 80%;
+        margin: 0 auto;
+        grid-template-columns : repeat(2, 1fr)
+    }
+    .ye .btn {
+        line-height: 104px;
+        top: 27rem;
+    }
+    footer nav {
+        width: 100%;
+        max-width: 80%;
+    }
+    footer .thanks {
+        top: 51rem;
+    }
+    .long-form-inside iframe{
+      
+    }
+    .long-form-inside .top2{
+        display: block;
+    }
+}
+
+
+@media screen and (max-width: 425px) {
+    html{
+        font-size: 10px;
+    }
+    .title h1 {
+        font-size: 4rem;
+    }
+    .abme {
+        flex-direction: column;
+        height: 1300px !important;
+    }
+    .abme .left {
+        width: 100%;
+    }
+    .abme h2, .long-form h2, .short-form h2, footer h1{
+        font-size: 3rem;
+    }
+    .abme .left {
+        order: 2;
+        padding: 20px;
+    }
+    .abme .right {
+        order: 1;
+        width: 90%;
+        height: 300px;
+        margin: 20px auto;
+    }
+    .long-form {
+        height:  auto !important;
+    }
+    .long-form .inner {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .long-form-c {
+        padding: 20px 0;
+    }
+    .short-form {
+        height: auto !important;
+    }
+    .short-form-c .inner  {
+        padding: 30px 0;
+    }
+    .short-form-c .inner .sh {
+        flex-basis: 90%;
+    }
+
+    .long-form-inside iframe{
+      
+    }
+    .long-form-inside .top2{
+        display: block;
+    }
+    
+
+}
